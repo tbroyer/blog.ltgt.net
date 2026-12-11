@@ -67,15 +67,15 @@
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "@lit-labs/rollup-plugin-minify-html-literals": "^0.2.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
-    "@rollup/plugin-terser": "^1.0.2",
+    "@rollup/plugin-terser": "^1.1.0",
     "markdown-it-anchor": "^9.2.1",
     "markdown-it-attrs": "^5.0.1",
-    "rollup": "^4.68.8",
+    "rollup": "^4.70.0",
     "wireit": "^0.15.0"
   },
   "dependencies": {
     "a11y-syntax-highlighting": "^1.1.0",
-    "playground-elements": "^0.21.3"
+    "playground-elements": "^0.22.0"
   },
   "overrides": {
     "lit": "^3.3.2"
